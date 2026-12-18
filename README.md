@@ -3,8 +3,6 @@
 > - ⚠️ Developers who comply with COPPA regulations, please ensure you are using v1.2.5 and above of the Adapter.
 
 > Changelog
-> - v1.3.4: Support Max v13.3.0 and above, TopOn SDK v6.6.72 and above
-> - v1.3.3: Support Max v13.3.0 and above, TopOn SDK v6.6.72 and above
 > - v1.3.0: Support Max v13.3.0 and above, TopOn SDK v6.5.50 and above
 >
 > - v1.2.9: Support Max v13.3.0 and above, TopOn SDK v6.5.50 and above
@@ -22,7 +20,7 @@
 
 ## Step 1. Integrate TopOn SDK
 
-Please download the sdk from the ThinkUp dashboard, it is recommended to integrate **TUSDK v6.6.72 and above**
+Please download the sdk from the topon background, it is recommended to integrate **TopOn v6.4.69 and above**
 
 ---
 
@@ -55,7 +53,7 @@ repositories {
 
 dependencies {
     //Alex Adapter
-    api 'io.github.alex-only:max_adapter_tu:1.3.4'
+    api 'io.github.alex-only:max_adapter_tu:1.3.0'
 }
 ```
 
@@ -94,7 +92,7 @@ Add a file in the Assets/AnyThinkAds/Plugins/Android/NonChina/mediation director
     <androidPackages>
 
         <androidPackage spec="com.applovin:applovin-sdk:13.6.0"/>
-        <androidPackage spec="io.github.alex-only:max_adapter_tu:1.3.4"/>
+        <androidPackage spec="io.github.alex-only:max_adapter_tu:1.3.0"/>
         
     </androidPackages>
 </dependencies>
