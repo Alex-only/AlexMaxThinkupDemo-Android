@@ -1,9 +1,13 @@
 # ⚠️ **注**：仅支持搭配 **TUSDK** 使用
 
 > **温馨提示**：遵守COPPA规定的开发者，请确保使用v1.2.2及以上版本的Adapter
-> - **v1.3.0版本更新说明:修复已知问题
+> - **v1.3.4版本更新说明**:
+>   1. 仅支持Max v13.3.0及以上; 仅支持TopOn v6.6.72及以上
+> - **v1.3.3版本更新说明**:
+> - 1. 仅支持Max v13.3.0及以上; 仅支持TopOn v6.6.72及以上
+> - **v1.3.0版本更新说明**:修复已知问题
 >   1. 仅支持Max v13.3.0及以上; 仅支持TopOn v6.5.50及以上
-> - **v1.2.9版本更新说明:
+> - **v1.2.9版本更新说明**:
 >   1. 仅支持Max v13.3.0及以上; 仅支持TopOn v6.5.50及以上
 >   2. **Banner 广告升级**：新增对平板设备的支持（尺寸规格：LEADER - 728x90）
 >   3. **自适应 Banner (Adaptive Banners)**：新增支持，已适配 Admob、Google Ad Manager、Liftoff Monetize、Pangle 及 Yandex 平台
@@ -18,7 +22,7 @@
 
 ## 一. 接入TopOn SDK
 
-请从TopOn后台下载接入SDK，建议接入**TopOn v6.4.69及以上版本**。
+请从TopOn后台下载接入SDK，建议接入**TopOn v6.6.72及以上版本**。
 
 **注意**：在调用new TURewardVideoAd()、new TUInterstitial()、new TUBannerView()时，**必须传入Activity**，否则Max广告将请求失败
 
@@ -54,7 +58,7 @@ repositories {
 
 dependencies {
     //Alex Adapter
-    api 'io.github.alex-only:max_adapter_tu:1.3.0'
+    api 'io.github.alex-only:max_adapter_tu:1.3.4'
 }
 ```
 
@@ -93,7 +97,7 @@ dependencies {
     <androidPackages>
 
         <androidPackage spec="com.applovin:applovin-sdk:13.6.0"/>
-        <androidPackage spec="io.github.alex-only:max_adapter_tu:1.3.0"/>
+        <androidPackage spec="io.github.alex-only:max_adapter_tu:1.3.4"/>
         
     </androidPackages>
 </dependencies>
